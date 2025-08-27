@@ -1,0 +1,25 @@
+{
+  "name": "oop-dev-data-card-generator",
+  "version": "1.0.0",
+  "main": "DevCardManager.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MondliWentandane/OOP-Dev-Data-Card-Generator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MondliWentandane/OOP-Dev-Data-Card-Generator/issues"
+  },
+  "homepage": "https://github.com/MondliWentandane/OOP-Dev-Data-Card-Generator#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "type": "module"
+}
